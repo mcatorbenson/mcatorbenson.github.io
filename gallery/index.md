@@ -8,6 +8,10 @@ Below is a non-exhaustive list of photos from prior fieldwork expeditions. This 
 
 <div class="image-grid">
 
+  <a href="/assets/images/tx1.jpg" class="lightbox">
+    <img src="/assets/images/tx1.jpg" alt="Texas, May 2026">
+  </a>
+
   <a href="/assets/images/nam1.jpg" class="lightbox">
     <img src="/assets/images/nam1.jpg" alt="Namibia, November 2025">
   </a>
