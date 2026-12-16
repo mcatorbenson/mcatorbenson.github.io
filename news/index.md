@@ -6,7 +6,7 @@ title: News
 # News
 ### December 15th, 2026: Manuscript accepted for publication
 <a href="../assets/temp/liu27JOHRS.png" class="lightbox">
-    <img src="../assets/temp/lui27JOHRS.png" alt="Liu 2027 - Journal of Hydrology: Regional Studies">
+    <img src="../assets/temp/liu27JOHRS.png" alt="Liu 2027 - Journal of Hydrology: Regional Studies">
 </a>
 
 > **"Long-term streamflow variability and future hydrological risk along the northern boundary of the East Asian Summer Monsoon"** by Yuxin Liu and Professor Feng Chen (Yunnan University) has been published in the February 2027 issue of Journal of Hydrology: Regional Studies. It can be accessed [here](https://doi.org/10.1016/j.ejrh.2026.104316).
