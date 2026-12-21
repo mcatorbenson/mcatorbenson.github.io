@@ -4,12 +4,20 @@ title: News
 ---
 
 # News
+### December 22nd, 2026: Manuscript published
+<a href="../assets/temp/dixon27BOR.png" class="lightbox">
+    <img src="../assets/temp/dixon27BOR.png" alt="Dixon 2027 - Boreas">
+</a>
+
+> **"Annual radiocarbon measurements from Irish bog pine around the 8.2 ka event"** by Dr. Elisabetta Dixon (Queen's University Belfast) and others has been published in the first issue of 2027 in *Boreas*. You can find the paper [here](https://doi.org/10.1111/bor.70100).
+
+
 ### December 15th, 2026: Manuscript accepted for publication
 <a href="../assets/temp/liu27JOHRS.png" class="lightbox">
     <img src="../assets/temp/liu27JOHRS.png" alt="Liu 2027 - Journal of Hydrology: Regional Studies">
 </a>
 
-> **"Long-term streamflow variability and future hydrological risk along the northern boundary of the East Asian Summer Monsoon"** by Yuxin Liu and Professor Feng Chen (Yunnan University) has been published in the February 2027 issue of Journal of Hydrology: Regional Studies. It can be accessed [here](https://doi.org/10.1016/j.ejrh.2026.104316).
+> **"Long-term streamflow variability and future hydrological risk along the northern boundary of the East Asian Summer Monsoon"** by Yuxin Liu and Professor Feng Chen (Yunnan University) has been published in the February 2027 issue of *Journal of Hydrology: Regional Studies*. It can be accessed [here](https://doi.org/10.1016/j.ejrh.2026.104316).
 
 
 ### November 14th, 2026: Manuscript accepted for publication
