@@ -9,7 +9,7 @@ title: News
     <img src="../assets/temp/dixon27BOR.png" alt="Dixon 2027 - Boreas">
 </a>
 
-> **"Annual radiocarbon measurements from Irish bog pine around the 8.2 ka event"** by Dr. Elisabetta Dixon (Queen's University Belfast) and others has been published in the first issue of 2027 in *Boreas*. You can find the paper [here](https://doi.org/10.1111/bor.70100).
+> **"Annual radiocarbon measurements from Irish bog pine around the 8.2 ka event"** by Dr. Elisabetta Dixon (Queen's University Belfast) and others has been published in the first 2027 issue of *Boreas*. You can find the paper [here](https://doi.org/10.1111/bor.70100).
 
 
 ### December 15th, 2026: Manuscript accepted for publication
