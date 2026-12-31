@@ -9,7 +9,15 @@ title: News
     <img src="../assets/temp/zhao27INNG" alt="Zhao 2027 - The Innovation Geoscience">
 </a>
 
-> The article **"Limited impact of the Tibetan Plateau’s water supply on dynasties in Imperial China"** by Xiaoen Zhao and Professor Feng Chen (Yunnan University) has published in *The Innovation Geoscience*. You can find the paper [here](https://doi.org/10.59717/j.tig.2027.100275).
+> The article **"Limited impact of the Tibetan Plateau’s water supply on dynasties in Imperial China"** by Xiaoen Zhao and Professor Feng Chen (Yunnan University) has been published in *The Innovation Geoscience*. You can find the paper [here](https://doi.org/10.59717/j.tig.2027.100275).
+
+
+### December 31st, 2026: Paper published
+<a href="../assets/temp/wei26FR.png" class="lightbox">
+    <img src="../assets/temp/wei26FR.png" alt="Wei 2026 - Forestry Research">
+</a>
+
+> A paper entitled **"Limited impact of the Tibetan Plateau’s water supply on dynasties in Imperial China"** by Xiaoxu Wei and Professor Feng Chen (Yunnan University) was published in *Forestry Research*, accesible [here](https://doi.org/10.48130/forres-0026-0045).
 
 
 ### December 22nd, 2026: Manuscript published
