@@ -6,7 +6,7 @@ title: News
 # News
 ### January 1st, 2027: Article published
 <a href="../assets/temp/zhao27INNG.png" class="lightbox">
-    <img src="../assets/temp/zhao27INNG" alt="Zhao 2027 - The Innovation Geoscience">
+    <img src="../assets/temp/zhao27INNG.png" alt="Zhao 2027 - The Innovation Geoscience">
 </a>
 
 > The article **"Limited impact of the Tibetan Plateau’s water supply on dynasties in Imperial China"** by Xiaoen Zhao and Professor Feng Chen (Yunnan University) has been published in *The Innovation Geoscience*. You can find the paper [here](https://doi.org/10.59717/j.tig.2027.100275).
